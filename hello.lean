@@ -1,6 +1,5 @@
 import Mathlib.Data.Nat.Choose.Sum
 
-#align_import data.nat.choose.sum from "leanprover-community/mathlib"@"4c19a16e4b705bf135cf9a80ac18fcc99c438514"
 
 open Nat
 
